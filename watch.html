@@ -1,0 +1,53 @@
+<section id="watch" class="page-section">
+  <div class="watch-container">
+    <div class="watch-header">
+      <h1>WatchList</h1>
+      <p class="subtitle">Organize and track movies, songs, tutorials, and more in customizable categories.</p>
+    </div>
+
+    <div class="top-controls">
+      <div class="left-controls">
+        <label for="global-search" class="sr-only">Search all lists</label>
+        <input 
+          type="text" 
+          id="global-search" 
+          placeholder="Search across all categories and items..."
+        />
+      </div>
+      <div class="right-controls">
+        <button class="btn ghost small" id="exportBtn">
+          <i class="fas fa-file-export"></i> Export
+        </button>
+        <button class="btn ghost small" id="importBtn">
+          <i class="fas fa-file-import"></i> Import
+        </button>
+      </div>
+    </div>
+
+    <div class="add-section">
+      <div class="top-controls">
+        <div class="left-controls">
+          <label for="categoryName" class="sr-only">New Category Name</label>
+          <input 
+            type="text" 
+            id="categoryName" 
+            placeholder="Enter a new category name (e.g., Movies, Recipes)"
+          />
+        </div>
+        <div class="right-controls">
+          <button class="btn primary" id="addCategoryBtn">
+            <i class="fas fa-plus"></i> Add Category
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="categoriesContainer" class="categories">
+      <div class="empty">
+        <i class="fas fa-box-open" style="font-size: 30px; margin-bottom: 10px;"></i>
+        <p>Your WatchList is empty. Start by adding a new category above!</p>
+      </div>
+    </div>
+
+  </div>
+</section>
